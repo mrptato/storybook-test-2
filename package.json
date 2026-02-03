@@ -1,0 +1,7 @@
+{
+  "name": "repo-test-2",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ]
+}
